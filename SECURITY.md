@@ -7,7 +7,7 @@ Security and patient data privacy are foundational to everything we build at **Z
 If you discover a security vulnerability, please **do not** open a public GitHub issue.
 
 Instead, report it privately to our security team:
-- **Email:** `security@zytho.in` *(replace with your active security/founder email)*
+- **Email:** `aritrosah2025@gmail.com`
 - Please include steps to reproduce, affected endpoints/components, and potential impact.
 
 We aim to acknowledge reports within **48 hours** and provide a remediation timeline as quickly as possible.
