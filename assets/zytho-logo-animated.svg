@@ -3,29 +3,36 @@
     <mask id="pulseCutoutAnim">
       <rect width="512" height="512" fill="white" />
       <path
-        d="M 148 318 L 214 252 L 232 252 L 246 210 L 266 302 L 280 252 L 298 252 L 364 186"
+        d="M 106 346 L 194 258 L 222 258 L 240 218 L 266 318 L 284 258 L 312 258 L 406 164"
         fill="none"
         stroke="black"
-        stroke-width="34"
+        stroke-width="44"
         stroke-linecap="square"
         stroke-linejoin="miter"
       />
     </mask>
 
     <style>
+      .z-mark {
+        stroke: #0A0A0A;
+      }
+      @media (prefers-color-scheme: dark) {
+        .z-mark {
+          stroke: #FAF8F0;
+        }
+      }
       .pulse-beam {
-        stroke-dasharray: 95 260;
-        stroke-dashoffset: 355;
+        stroke-dasharray: 120 320;
+        stroke-dashoffset: 440;
         animation: ecgSweep 2.2s cubic-bezier(0.4, 0, 0.2, 1) infinite;
       }
       .pulse-beep {
-        transform-origin: 256px 256px;
         animation: heartBeep 2.2s ease-in-out infinite;
       }
       @keyframes ecgSweep {
         0% {
-          stroke-dashoffset: 355;
-          opacity: 0.2;
+          stroke-dashoffset: 440;
+          opacity: 0.25;
         }
         20% {
           opacity: 1;
@@ -35,37 +42,26 @@
           opacity: 1;
         }
         100% {
-          stroke-dashoffset: -40;
+          stroke-dashoffset: -50;
           opacity: 0;
         }
       }
       @keyframes heartBeep {
-        0%, 100% {
-          opacity: 0.45;
-        }
-        38% {
-          opacity: 0.6;
-        }
-        48% {
-          opacity: 1;
-        }
-        58% {
-          opacity: 0.55;
-        }
+        0%, 100% { opacity: 0.4; }
+        38% { opacity: 0.55; }
+        48% { opacity: 1; }
+        58% { opacity: 0.5; }
       }
     </style>
   </defs>
 
-  <!-- Rounded Obsidian Badge (works cleanly in both Light & Dark GitHub themes) -->
-  <rect width="512" height="512" rx="96" fill="#0A0A0A" />
-
-  <!-- Geometric Z Monogram -->
+  <!-- Fully transparent background: zero corner/box leak in any theme -->
   <g mask="url(#pulseCutoutAnim)">
     <path
-      d="M 172 222 L 172 178 Q 172 168 182 168 L 330 168 Q 340 168 333 176 L 179 336 Q 172 344 182 344 L 330 344 Q 340 344 340 334 L 340 290"
+      class="z-mark"
+      d="M 134 218 L 134 148 Q 134 134 148 134 L 364 134 Q 378 134 368 145 L 144 367 Q 134 378 148 378 L 364 378 Q 378 378 378 364 L 378 294"
       fill="none"
-      stroke="#FAF8F0"
-      stroke-width="28"
+      stroke-width="38"
       stroke-linecap="butt"
       stroke-linejoin="round"
     />
@@ -74,10 +70,10 @@
   <!-- Base Clinical Mint Pulse Line -->
   <path
     class="pulse-beep"
-    d="M 158 308 L 214 252 L 232 252 L 246 210 L 266 302 L 280 252 L 298 252 L 354 196"
+    d="M 118 334 L 194 258 L 222 258 L 240 218 L 266 318 L 284 258 L 312 258 L 394 176"
     fill="none"
     stroke="#14B8A6"
-    stroke-width="14"
+    stroke-width="18"
     stroke-linecap="butt"
     stroke-linejoin="miter"
   />
@@ -85,10 +81,10 @@
   <!-- Animated ECG Sweep Beep -->
   <path
     class="pulse-beam"
-    d="M 158 308 L 214 252 L 232 252 L 246 210 L 266 302 L 280 252 L 298 252 L 354 196"
+    d="M 118 334 L 194 258 L 222 258 L 240 218 L 266 318 L 284 258 L 312 258 L 394 176"
     fill="none"
     stroke="#5EEAD4"
-    stroke-width="16"
+    stroke-width="20"
     stroke-linecap="round"
     stroke-linejoin="miter"
   />
