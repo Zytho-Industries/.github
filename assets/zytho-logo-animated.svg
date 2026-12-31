@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="160" height="160" role="img" aria-label="Zytho Industries Logo">
+  <defs>
+    <mask id="pulseCutoutAnim">
+      <rect width="512" height="512" fill="white" />
+      <path
+        d="M 148 318 L 214 252 L 232 252 L 246 210 L 266 302 L 280 252 L 298 252 L 364 186"
+        fill="none"
+        stroke="black"
+        stroke-width="34"
+        stroke-linecap="square"
+        stroke-linejoin="miter"
+      />
+    </mask>
+
+    <style>
+      .pulse-beam {
+        stroke-dasharray: 95 260;
+        stroke-dashoffset: 355;
+        animation: ecgSweep 2.2s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+      }
+      .pulse-beep {
+        transform-origin: 256px 256px;
+        animation: heartBeep 2.2s ease-in-out infinite;
+      }
+      @keyframes ecgSweep {
+        0% {
+          stroke-dashoffset: 355;
+          opacity: 0.2;
+        }
+        20% {
+          opacity: 1;
+        }
+        75% {
+          stroke-dashoffset: 0;
+          opacity: 1;
+        }
+        100% {
+          stroke-dashoffset: -40;
+          opacity: 0;
+        }
+      }
+      @keyframes heartBeep {
+        0%, 100% {
+          opacity: 0.45;
+        }
+        38% {
+          opacity: 0.6;
+        }
+        48% {
+          opacity: 1;
+        }
+        58% {
+          opacity: 0.55;
+        }
+      }
+    </style>
+  </defs>
+
+  <!-- Rounded Obsidian Badge (works cleanly in both Light & Dark GitHub themes) -->
+  <rect width="512" height="512" rx="96" fill="#0A0A0A" />
+
+  <!-- Geometric Z Monogram -->
+  <g mask="url(#pulseCutoutAnim)">
+    <path
+      d="M 172 222 L 172 178 Q 172 168 182 168 L 330 168 Q 340 168 333 176 L 179 336 Q 172 344 182 344 L 330 344 Q 340 344 340 334 L 340 290"
+      fill="none"
+      stroke="#FAF8F0"
+      stroke-width="28"
+      stroke-linecap="butt"
+      stroke-linejoin="round"
+    />
+  </g>
+
+  <!-- Base Clinical Mint Pulse Line -->
+  <path
+    class="pulse-beep"
+    d="M 158 308 L 214 252 L 232 252 L 246 210 L 266 302 L 280 252 L 298 252 L 354 196"
+    fill="none"
+    stroke="#14B8A6"
+    stroke-width="14"
+    stroke-linecap="butt"
+    stroke-linejoin="miter"
+  />
+
+  <!-- Animated ECG Sweep Beep -->
+  <path
+    class="pulse-beam"
+    d="M 158 308 L 214 252 L 232 252 L 246 210 L 266 302 L 280 252 L 298 252 L 354 196"
+    fill="none"
+    stroke="#5EEAD4"
+    stroke-width="16"
+    stroke-linecap="round"
+    stroke-linejoin="miter"
+  />
+</svg>
